@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Transforme seu futuro com cursos de programação, desenvolvimento web, IA e muito mais. Escola de tecnologia com metodologia prática e foco em empregabilidade.">
+  <meta name="keywords" content="escola de tecnologia, cursos de programação, desenvolvimento web, inteligência artificial, carreira tech">
+  <meta name="author" content="TechVerse Academy">
+  <meta name="theme-color" content="#2563EB">
+  <meta property="og:title" content="TechVerse Academy - Transforme seu futuro na tecnologia">
+  <meta property="og:description" content="Cursos práticos de programação, desenvolvimento e IA. Prepare-se para o mercado de trabalho.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://techverse.academy">
+  <meta property="og:image" content="https://techverse.academy/og-image.jpg">
+  <title>TechVerse Academy | Escola de Tecnologia</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Barra de progresso -->
+  <div class="progress-bar" id="progressBar" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" aria-label="Progresso de leitura"></div>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="container header-container">
+      <a href="#hero" class="logo" aria-label="TechVerse Academy - Página inicial">
+        <div class="logo-icon">
+          <svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+            <rect width="36" height="36" rx="8" fill="url(#logoGradient)"/>
+            <path d="M10 24L18 10L26 24H10Z" fill="white"/>
+            <circle cx="18" cy="15" r="4" fill="white" fill-opacity="0.9"/>
+            <defs>
+              <linearGradient id="logoGradient" x1="0" y1="0" x2="36" y2="36">
+                <stop stop-color="#2563EB"/>
+                <stop offset="1" stop-color="#7C3AED"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <span class="logo-text">TechVerse</span>
+      </a>
+
+      <nav class="nav" id="navMenu" aria-label="Navegação principal">
+        <ul class="nav-list">
+          <li><a href="#hero" class="nav-link active" data-i18n="nav-home">Início</a></li>
+          <li><a href="#sobre" class="nav-link" data-i18n="nav-about">Sobre</a></li>
+          <li><a href="#cursos" class="nav-link" data-i18n="nav-courses">Cursos</a></li>
+          <li><a href="#diferenciais" class="nav-link" data-i18n="nav-differentials">Diferenciais</a></li>
+          <li><a href="#depoimentos" class="nav-link" data-i18n="nav-testimonials">Depoimentos</a></li>
+          <li><a href="#contato" class="nav-link" data-i18n="nav-contact">Contato</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <div class="language-selector">
+          <button id="btnLang" class="icon-btn" aria-label="Selecionar idioma" title="Idioma">
+            <span data-i18n="lang-code">PT</span>
+          </button>
+          <div class="lang-dropdown" id="langDropdown">
+            <button data-lang="pt" class="lang-option active">Português</button>
+            <button data-lang="en" class="lang-option">English</button>
+            <button data-lang="es" class="lang-option">Español</button>
+            <button data-lang="fr" class="lang-option">Français</button>
+          </div>
+        </div>
+        <button id="themeToggle" class="icon-btn" aria-label="Alternar tema" title="Alternar tema">
+          <span class="theme-icon-dark">☀️</span>
+          <span class="theme-icon-light">🌙</span>
+        </button>
+        <button class="hamburger" id="hamburgerBtn" aria-label="Abrir menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <h1 class="hero-title" data-i18n="hero-title">Transforme seu futuro através da tecnologia.</h1>
+          <p class="hero-subtitle" data-i18n="hero-subtitle">Aprenda programação, desenvolvimento web, inteligência artificial e as habilidades mais procuradas pelo mercado.</p>
+          <div class="hero-buttons">
+            <a href="#cursos" class="btn btn-primary" data-i18n="hero-courses">Conhecer Cursos</a>
+            <a href="#contato" class="btn btn-outline" data-i18n="hero-enroll">Inscreva-se Agora</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-number" data-target="20000" data-suffix="+">0</span>
+              <span class="stat-label" data-i18n="stat-students">alunos formados</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number" data-target="150" data-suffix="+">0</span>
+              <span class="stat-label" data-i18n="stat-courses">cursos disponíveis</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number" data-target="500" data-suffix="+">0</span>
+              <span class="stat-label" data-i18n="stat-partners">empresas parceiras</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-mockup">
+          <div class="floating-element code-snippet" aria-hidden="true">
+            <code>const future = "tech";</code>
+          </div>
+          <div class="floating-element badge-ia" aria-hidden="true">
+            <span>🤖 IA</span>
+          </div>
+          <div class="platform-mockup">
+            <div class="mockup-header">
+              <span class="mockup-dot"></span>
+              <span class="mockup-dot"></span>
+              <span class="mockup-dot"></span>
+            </div>
+            <div class="mockup-body">
+              <div class="code-line"><span class="tag">&lt;html&gt;</span></div>
+              <div class="code-line indent"><span class="tag">&lt;body&gt;</span></div>
+              <div class="code-line indent-2"><span class="prop">display:</span> <span class="value">flex</span>;</div>
+              <div class="code-line indent-2"><span class="prop">justify-content:</span> <span class="value">center</span>;</div>
+              <div class="code-line indent"><span class="tag">&lt;/body&gt;</span></div>
+              <div class="code-line"><span class="tag">&lt;/html&gt;</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sobre a Escola -->
+    <section id="sobre" class="about section">
+      <div class="container two-columns">
+        <div class="text-content">
+          <h2 data-i18n="about-title">Sobre a TechVerse Academy</h2>
+          <p data-i18n="about-text">Somos uma escola de tecnologia focada em formar profissionais preparados para o mercado. Nossa metodologia combina teoria e prática intensiva, com projetos reais desde o primeiro dia.</p>
+          <div class="values-grid">
+            <div class="value-item">
+              <span class="value-icon">🎯</span>
+              <strong data-i18n="mission">Missão:</strong>
+              <span data-i18n="mission-text">Transformar vidas através da educação tecnológica.</span>
+            </div>
+            <div class="value-item">
+              <span class="value-icon">🔭</span>
+              <strong data-i18n="vision">Visão:</strong>
+              <span data-i18n="vision-text">Ser referência em ensino tech na América Latina.</span>
+            </div>
+          </div>
+        </div>
+        <div class="image-content">
+          <div class="about-image glass">
+            <div class="image-placeholder">
+              <span>📚</span>
+              <p>Ambiente de aprendizagem</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cursos Oferecidos -->
+    <section id="cursos" class="courses section">
+      <div class="container">
+        <h2 class="section-title" data-i18n="courses-title">Nossos Cursos</h2>
+        
+        <!-- Filtro e pesquisa -->
+        <div class="courses-toolbar">
+          <input type="text" id="courseSearch" class="search-input" placeholder="🔍 Pesquisar cursos..." data-i18n-placeholder="search-placeholder" aria-label="Pesquisar cursos">
+          <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all" data-i18n="filter-all">Todos</button>
+            <button class="filter-btn" data-filter="frontend">Front-End</button>
+            <button class="filter-btn" data-filter="backend">Back-End</button>
+            <button class="filter-btn" data-filter="data">Dados</button>
+            <button class="filter-btn" data-filter="mobile">Mobile</button>
+            <button class="filter-btn" data-filter="security">Segurança</button>
+          </div>
+        </div>
+
+        <!-- Comparador de cursos -->
+        <div class="comparison-bar" id="comparisonBar">
+          <span data-i18n="compare-text">Comparar cursos (máx. 3):</span>
+          <div class="comparison-slots" id="comparisonSlots"></div>
+          <button id="compareBtn" class="btn btn-sm" data-i18n="compare-btn">Comparar</button>
+          <button id="clearCompare" class="btn btn-sm btn-outline" data-i18n="clear-compare">Limpar</button>
+        </div>
+
+        <!-- Cards de cursos -->
+        <div class="courses-grid" id="coursesGrid">
+          <!-- Os cards são gerados dinamicamente via JavaScript -->
+        </div>
+        
+        <!-- Modal de comparação -->
+        <div class="modal" id="compareModal">
+          <div class="modal-content glass">
+            <button class="modal-close" id="closeCompareModal">&times;</button>
+            <h3 data-i18n="compare-title">Comparação de Cursos</h3>
+            <div class="compare-table" id="compareTable"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Diferenciais -->
+    <section id="diferenciais" class="differentials section">
+      <div class="container">
+        <h2 class="section-title" data-i18n="differentials-title">Por que estudar na TechVerse?</h2>
+        <div class="differentials-grid">
+          <div class="diff-card glass">
+            <span class="diff-icon">📜</span>
+            <h4 data-i18n="diff1">Certificação Reconhecida</h4>
+          </div>
+          <div class="diff-card glass">
+            <span class="diff-icon">💻</span>
+            <h4 data-i18n="diff2">Aulas 100% Práticas</h4>
+          </div>
+          <div class="diff-card glass">
+            <span class="diff-icon">👨‍🏫</span>
+            <h4 data-i18n="diff3">Professores Especialistas</h4>
+          </div>
+          <div class="diff-card glass">
+            <span class="diff-icon">🚀</span>
+            <h4 data-i18n="diff4">Projetos Reais</h4>
+          </div>
+          <div class="diff-card glass">
+            <span class="diff-icon">🤝</span>
+            <h4 data-i18n="diff5">Suporte aos Alunos</h4>
+          </div>
+          <div class="diff-card glass">
+            <span class="diff-icon">👥</span>
+            <h4 data-i18n="diff6">Comunidade Exclusiva</h4>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Áreas de Atuação -->
+    <section id="carreiras" class="careers section">
+      <div class="container">
+        <h2 class="section-title" data-i18n="careers-title">Áreas de Atuação</h2>
+        <div class="careers-grid" id="careersGrid">
+          <!-- Gerado dinamicamente -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Metodologia de Ensino (Linha do tempo) -->
+    <section id="metodologia" class="methodology section">
+      <div class="container">
+        <h2 class="section-title" data-i18n="methodology-title">Nossa Metodologia</h2>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-marker">1</div>
+            <div class="timeline-content glass">
+              <h4 data-i18n="step1">Aprender</h4>
+              <p>Fundamentos teóricos essenciais.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-marker">2</div>
+            <div class="timeline-content glass">
+              <h4 data-i18n="step2">Praticar</h4>
+              <p>Exercícios e desafios diários.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-marker">3</div>
+            <div class="timeline-content glass">
+              <h4 data-i18n="step3">Projetos</h4>
+              <p>Desenvolvimento de soluções reais.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-marker">4</div>
+            <div class="timeline-content glass">
+              <h4 data-i18n="step4">Portfólio</h4>
+              <p>Construção de cases profissionais.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-marker">5</div>
+            <div class="timeline-content glass">
+              <h4 data-i18n="step5">Empregar</h4>
+              <p>Conexão com empresas parceiras.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Depoimentos -->
+    <section id="depoimentos" class="testimonials section">
+      <div class="container">
+        <h2 class="section-title" data-i18n="testimonials-title">O que nossos alunos dizem</h2>
+        <div class="carousel" id="testimonialCarousel">
+          <div class="carousel-track" id="carouselTrack">
+            <!-- Gerado dinamicamente -->
+          </div>
+          <button class="carousel-btn prev" id="prevBtn" aria-label="Depoimento anterior">‹</button>
+          <button class="carousel-btn next" id="nextBtn" aria-label="Próximo depoimento">›</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Empresas Parceiras -->
+    <section id="parceiros" class="partners section">
+      <div class="container">
+        <h2 class="section-title" data-i18n="partners-title">Empresas Parceiras</h2>
+        <div class="partners-grid" id="partnersGrid">
+          <!-- Logos gerados dinamicamente -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Simulador de Carreira -->
+    <section id="simulador" class="career-simulator section">
+      <div class="container">
+        <h2 class="section-title" data-i18n="simulator-title">Simulador de Carreira</h2>
+        <div class="simulator-box glass">
+          <div class="input-group">
+            <label for="areaInterest" data-i18n="sim-area">Área de interesse</label>
+            <select id="areaInterest">
+              <option value="frontend">Front-End</option>
+              <option value="backend">Back-End</option>
+              <option value="data">Ciência de Dados</option>
+              <option value="mobile">Mobile</option>
+            </select>
+          </div>
+          <div class="input-group">
+            <label for="levelCurrent" data-i18n="sim-level">Nível atual</label>
+            <select id="levelCurrent">
+              <option value="beginner">Iniciante</option>
+              <option value="intermediate">Intermediário</option>
+              <option value="advanced">Avançado</option>
+            </select>
+          </div>
+          <button id="simulateBtn" class="btn btn-primary" data-i18n="sim-btn">Simular</button>
+          <div class="simulator-result" id="simulatorResult"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="faq section">
+      <div class="container">
+        <h2 class="section-title" data-i18n="faq-title">Perguntas Frequentes</h2>
+        <div class="accordion">
+          <div class="accordion-item">
+            <button class="accordion-btn" aria-expanded="false" data-i18n="faq1-q">Preciso ter experiência?</button>
+            <div class="accordion-content" data-i18n="faq1-a">Não! Temos cursos para todos os níveis, do iniciante ao avançado.</div>
+          </div>
+          <div class="accordion-item">
+            <button class="accordion-btn" aria-expanded="false" data-i18n="faq2-q">Recebo certificado?</button>
+            <div class="accordion-content" data-i18n="faq2-a">Sim, todos os cursos oferecem certificado digital reconhecido.</div>
+          </div>
+          <div class="accordion-item">
+            <button class="accordion-btn" aria-expanded="false" data-i18n="faq3-q">Os cursos são online?</button>
+            <div class="accordion-content" data-i18n="faq3-a">Sim, 100% online com aulas ao vivo e gravadas.</div>
+          </div>
+          <div class="accordion-item">
+            <button class="accordion-btn" aria-expanded="false" data-i18n="faq4-q">Existe suporte?</button>
+            <div class="accordion-content" data-i18n="faq4-a">Sim, suporte via chat, fórum e mentorias ao vivo.</div>
+          </div>
+          <div class="accordion-item">
+            <button class="accordion-btn" aria-expanded="false" data-i18n="faq5-q">Os cursos possuem projetos práticos?</button>
+            <div class="accordion-content" data-i18n="faq5-a">Sim! Todos os módulos incluem projetos reais para seu portfólio.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section id="newsletter" class="newsletter section">
+      <div class="container">
+        <h2 data-i18n="newsletter-title">Receba conteúdos exclusivos sobre tecnologia</h2>
+        <form id="newsletterForm" class="newsletter-form">
+          <input type="email" id="newsEmail" placeholder="seu@email.com" required aria-label="E-mail para newsletter">
+          <button type="submit" class="btn btn-primary" data-i18n="subscribe">Inscrever</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="contact section">
+      <div class="container">
+        <h2 class="section-title" data-i18n="contact-title">Fale Conosco</h2>
+        <form id="contactForm" class="contact-form glass">
+          <div class="form-row">
+            <input type="text" id="contactName" placeholder="Nome completo" required aria-label="Nome completo">
+            <input type="email" id="contactEmail" placeholder="E-mail" required aria-label="E-mail">
+          </div>
+          <div class="form-row">
+            <input type="tel" id="contactPhone" placeholder="Telefone" aria-label="Telefone">
+            <select id="contactCourse" aria-label="Curso de interesse">
+              <option value="">Curso de interesse</option>
+              <option value="web">Desenvolvimento Web</option>
+              <option value="backend">Back-End</option>
+              <option value="data">Ciência de Dados</option>
+              <option value="mobile">Mobile</option>
+            </select>
+          </div>
+          <textarea id="contactMessage" placeholder="Sua mensagem" rows="4" required aria-label="Mensagem"></textarea>
+          <button type="submit" class="btn btn-primary" data-i18n="send">Enviar Mensagem</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="logo">TechVerse</div>
+        <p data-i18n="footer-rights">© 2025 TechVerse Academy. Todos os direitos reservados.</p>
+      </div>
+      <div class="footer-links">
+        <h4 data-i18n="footer-courses">Cursos</h4>
+        <a href="#">Web Development</a>
+        <a href="#">Data Science</a>
+        <a href="#">Mobile</a>
+      </div>
+      <div class="footer-links">
+        <h4 data-i18n="footer-legal">Legal</h4>
+        <a href="#" data-i18n="terms">Termos de Uso</a>
+        <a href="#" data-i18n="privacy">Política de Privacidade</a>
+      </div>
+      <div class="social-icons">
+        <span>📘</span><span>📷</span><span>🐦</span><span>💼</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botões flutuantes -->
+  <button id="backToTop" class="back-to-top" aria-label="Voltar ao topo">↑</button>
+  <div class="whatsapp-btn" id="whatsappBtn" aria-label="Fale conosco pelo WhatsApp">
+    <span>💬</span>
+  </div>
+  <div class="chatbot-btn" id="chatbotBtn" aria-label="Abrir chat de atendimento">
+    <span>🤖</span>
+  </div>
+  
+  <!-- Chatbot -->
+  <div class="chatbot-window" id="chatbotWindow">
+    <div class="chatbot-header">
+      <span>🤖 Assistente TechVerse</span>
+      <button id="closeChatbot">&times;</button>
+    </div>
+    <div class="chatbot-body" id="chatbotBody">
+      <div class="bot-message">Olá! Como posso ajudar? Pergunte sobre cursos, certificação, duração ou inscrição.</div>
+    </div>
+    <div class="chatbot-input">
+      <input type="text" id="chatbotInput" placeholder="Digite sua pergunta..." aria-label="Digite sua pergunta">
+      <button id="sendChatbot">➤</button>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div id="toastContainer" class="toast-container" aria-live="polite"></div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
